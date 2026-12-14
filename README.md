@@ -1,7 +1,7 @@
 # RetailScope
 
 **Implementasi Konsep Big Data melalui Dashboard Analisis Data Penjualan E-Commerce**  
-Project UAS Data Raya dan Pemrograman · Informatika, Universitas Negeri Jakarta.
+Project UAS Data Raya dan Pemrograman · Ilmu Komputer 2025, Universitas Negeri Jakarta.
 
 RetailScope adalah prototipe dashboard analitik batch berbasis Streamlit. Aplikasi membaca dataset transaksi nyata **Online Retail** dari UCI, mengaudit kualitasnya, memisahkan penjualan positif dari pembatalan/retur, lalu menyajikan ringkasan, eksplorasi, dan kaitannya dengan konsep Big Data 5V. Ini bukan marketplace atau sistem Big Data produksi.
 
