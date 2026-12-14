@@ -1,0 +1,40 @@
+{
+  "file": "Online Retail.xlsx",
+  "sha256": "43465a06f2ccf7c8b5bd2892bc7defb52f97487934fe93b16ae4c3936424676d",
+  "size_bytes": 23715344,
+  "raw_rows": 541909,
+  "raw_columns": 8,
+  "missing": {
+    "Description": 1454,
+    "CustomerID": 135080
+  },
+  "possible_duplicates": 5268,
+  "status_counts": {
+    "penjualan_valid": 530104,
+    "invoice_pembatalan": 9288,
+    "harga_tidak_positif": 1181,
+    "kuantitas_negatif_retur": 1336
+  },
+  "cancellation_marker_rows": 9288,
+  "negative_quantity_rows": 10624,
+  "missing_customer_valid_sales": 132220,
+  "valid_rows": 530104,
+  "excluded_rows": 11805,
+  "invoices": 19960,
+  "products": 3922,
+  "customers": 4338,
+  "countries": 38,
+  "gross_sales_gbp": 10666684.54,
+  "units": 5588376,
+  "average_invoice_gbp": 534.4,
+  "first_valid_date": "2010-12-01T08:26:00",
+  "last_valid_date": "2011-12-09T12:50:00",
+  "top_month": "2011-11",
+  "top_month_gbp": 1509496.33,
+  "top_product_code": "DOT",
+  "top_product_description": "DOTCOM POSTAGE",
+  "top_product_gbp": 206248.77,
+  "top_country": "United Kingdom",
+  "top_country_gbp": 9025222.08,
+  "audit_seconds": 77.32
+}
